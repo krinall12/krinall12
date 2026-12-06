@@ -67,13 +67,6 @@ Computing Science student at **Thompson Rivers University** in Kamloops, BC, and
 - **Gender Bias in Hiring AI ("Same Resume. Lower Score.")**: a case file with my teammate Khusmeet Kaur Bade that links computing science with literary and cultural theory, tied to UN SDG 5 (Gender Equality). We proposed the F.A.I.R. framework (Fix the data, Audit, Include, Review and report) and a "Swap Test" anyone can use to check an AI tool.
 - **AI in Software Engineering**: a research paper and implementation project for my software engineering course.
 
-## 📊 GitHub stats
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=krinall12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krinall12&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
 ## 📜 Certifications
 
 - NVIDIA: Fundamentals of Deep Learning
