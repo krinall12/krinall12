@@ -55,16 +55,16 @@ Computing Science student at **Thompson Rivers University** in Kamloops, BC, and
 
 ## 🚀 Projects
 
-| Project | What it is | Links |
+| Project | What it is | Links&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |---|---|---|
-| **Personal Portfolio Website** | Portfolio built with HTML, CSS and JavaScript, backed by Node.js, with a modular template structure and published through GitHub Pages | [Live site](https://krinall12.github.io/Portfolio/) · [Code](https://github.com/krinall12/Portfolio) |
-| **Tripmate Travel Agency Website** | Multi-page travel site hand-coded with only HTML, CSS and JavaScript, focused on responsive layouts and clear navigation | [Live site](https://krinall12.github.io/Tripmate-website/) · [Code](https://github.com/krinall12/Tripmate-website) |
+| **Personal Portfolio Website** | Portfolio built with HTML, CSS and JavaScript, backed by Node.js, with a modular template structure and published through GitHub Pages | [Live&nbsp;site](https://krinall12.github.io/Portfolio/)&nbsp;·&nbsp;[Code](https://github.com/krinall12/Portfolio) |
+| **Tripmate Travel Agency Website** | Multi-page travel site hand-coded with only HTML, CSS and JavaScript, focused on responsive layouts and clear navigation | [Live&nbsp;site](https://krinall12.github.io/Tripmate-website/)&nbsp;·&nbsp;[Code](https://github.com/krinall12/Tripmate-website) |
 | **Temperature Converter & Testing Suite** | Java 21 project built with test-driven development, JUnit 5 and Maven to catch regressions during refactoring | [Code](https://github.com/krinall12/TemperatureConverterProject) |
-| **Formula 1 World Championship Dashboard** | Interactive Power BI dashboard covering 875 races, 861 drivers, 212 teams and 74 years of data, built with Power Query and DAX | Dashboard PDF |
+| **Formula 1 World Championship Dashboard** | Interactive Power BI dashboard covering 875 races, 861 drivers, 212 teams and 74 years of data, built with Power Query and DAX | [Dashboard&nbsp;PDF](https://drive.google.com/file/d/1d_zyVDHOXiQYKXvW5E1eOUQk7lNqR4bn/view?usp=sharing) |
 
 ## 🔬 Research
 
-- **Gender Bias in Hiring AI ("Same Resume. Lower Score.")**: a case file with my teammate Khusmeet Kaur Bade that links computing science with literary and cultural theory, tied to UN SDG 5 (Gender Equality). We proposed the F.A.I.R. framework (Fix the data, Audit, Include, Review and report) and a "Swap Test" anyone can use to check an AI tool.
+- **Gender Bias in Hiring AI ("Same Resume. Lower Score.")**: a case file with my teammate Khusmeet Kaur Bade that links computing science with literary and cultural theory, tied to UN SDG 5 (Gender Equality). We proposed the F.A.I.R. framework (Fix the data, Audit, Include, Review and report) and a "Swap Test" anyone can use to check an AI tool. [Read&nbsp;the&nbsp;PDF](https://drive.google.com/file/d/1GTACnFs9PIzdPhhyfGYlF837pysh11xu/view?usp=sharing)
 - **AI in Software Engineering**: a research paper and implementation project for my software engineering course.
 
 ## 📜 Certifications
